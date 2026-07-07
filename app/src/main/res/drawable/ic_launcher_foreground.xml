@@ -1,0 +1,31 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Printer shadow / depth -->
+    <path android:fillColor="#E0E0E0" android:pathData="M24,68 h60 v6 h-60 z"/>
+    
+    <!-- Paper in input tray -->
+    <path android:fillColor="#BDBDBD" android:pathData="M34,24 h40 v30 h-40 z"/>
+    
+    <!-- Printer body -->
+    <path android:fillColor="#2196F3" android:pathData="M20,44 h68 a6,6 0 0 1 6,6 v18 a6,6 0 0 1 -6,6 h-68 a6,6 0 0 1 -6,-6 v-18 a6,6 0 0 1 6,-6 z"/>
+    
+    <!-- Darker bottom piece of printer -->
+    <path android:fillColor="#1976D2" android:pathData="M14,64 h80 v4 a6,6 0 0 1 -6,6 h-68 a6,6 0 0 1 -6,-6 v-4 z"/>
+    
+    <!-- Paper coming out -->
+    <path android:fillColor="#FAFAFA" android:pathData="M30,56 h48 v28 h-48 z"/>
+    <path android:fillColor="#ECEFF1" android:pathData="M30,56 h48 v2 h-48 z"/>
+    
+    <!-- Colorful PrintXpress elements on the paper (Cyan, Magenta, Yellow blocks) -->
+    <path android:fillColor="#00BCD4" android:pathData="M38,64 h12 v12 h-12 z"/>
+    <path android:fillColor="#E91E63" android:pathData="M54,64 h12 v12 h-12 z"/>
+    <path android:fillColor="#FFEB3B" android:pathData="M38,78 h28 v2 h-28 z"/>
+    
+    <!-- Power Button -->
+    <path android:fillColor="#81D4FA" android:pathData="M78,53 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0"/>
+    
+</vector>
